@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>山口拓美｜白髪を“染める”から“楽しむ”へ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="白髪を“染める”から“楽しむ”へ。忙しい大人女性のために、2時間以内でカットとカラーを完結させるマンツーマン美容師・山口拓美。">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{
+      font-family:system-ui,-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;
+      line-height:1.8;color:#333;background-color:#faf7f6;
+    }
+    a{text-decoration:none;color:inherit;}
+    img{max-width:100%;display:block;}
+
+    .container{width:90%;max-width:1080px;margin:0 auto;}
+
+    header{
+      background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:10;
+    }
+    .header-inner{
+      display:flex;align-items:center;justify-content:space-between;padding:12px 0;
+    }
+    .logo{font-size:1.1rem;font-weight:700;letter-spacing:0.15em;}
+    .logo-sub{display:block;font-size:0.75rem;opacity:.7;}
+
+    nav ul{display:flex;gap:16px;list-style:none;font-size:0.9rem;}
+    nav a{position:relative;padding-bottom:2px;}
+    nav a::after{
+      content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:#d59aa5;transition:.2s;
+    }
+    nav a:hover::after{width:100%;}
+
+    /* ヒーロー */
+    .hero{
+      padding:60px 0 40px;
+      background:radial-gradient(circle at top left,#ffeef2 0,#faf7f6 45%,#ffffff 100%);
+    }
+    .hero-inner{
+      display:grid;grid-template-columns:minmax(0,3fr)minmax(0,2fr);gap:40px;align-items:center;
+    }
+
+    .hero-tagline{
+      font-size:0.85rem;letter-spacing:0.3em;text-transform:uppercase;color:#a07a80;margin-bottom:12px;
+    }
+    .hero-title{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:8px;line-height:1.4;}
+    .hero-caption{font-size:0.9rem;color:#666;margin-bottom:24px;}
+    .hero-copy{font-size:0.95rem;margin-bottom:24px;}
+
+    .hero-photo{
+      width:100%;border-radius:24px;overflow:hidden;
+      border:6px solid #fff;box-shadow:0 18px 40px rgba(0,0,0,0.08);
+    }
+
+    .btn-main{
+      padding:10px 24px;border-radius:999px;border:none;background:linear-gradient(135deg,#d59aa5,#f0c1cc);
+      color:#fff;font-size:0.95rem;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,0.08);
+    }
+    .btn-sub{
+      padding:10px 20px;border-radius:999px;border:1px solid #d59aa5;background:#fff;color:#a45f6b;font-size:0.9rem;cursor:pointer;
+    }
+    .hero-buttons{display:flex;gap:12px;flex-wrap:wrap;}
+
+    section{padding:56px 0;}
+    .section-title{text-align:center;font-size:1.4rem;margin-bottom:8px;}
+    .section-subtitle{text-align:center;font-size:0.85rem;color:#888;margin-bottom:32px;}
+
+    /* MENU */
+    .menu-grid{
+      display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:16px;
+    }
+    .menu-card{
+      background:#fff;border-radius:18px;padding:18px;font-size:0.9rem;box-shadow:0 4px 14px rgba(0,0,0,0.03);
+    }
+    .menu-title{font-weight:600;margin-bottom:4px;}
+    .menu-price{text-align:right;color:#a45f6b;margin-top:8px;font-size:0.85rem;}
+
+    /* PROFILE */
+    .profile-wrapper{
+      display:grid;grid-template-columns:minmax(0,1.4fr)minmax(0,2fr);gap:32px;align-items:center;
+    }
+    .profile-photo{
+      width:100%;aspect-ratio:1/1;border-radius:999px;overflow:hidden;
+      box-shadow:0 8px 24px rgba(0,0,0,0.06);
+    }
+
+    /* ACCESS */
+    .access-box{
+      background:#fff;border-radius:18px;padding:20px;max-width:760px;margin:0 auto;box-shadow:0 6px 18px rgba(0,0,0,0.04);
+      font-size:0.9rem;
+    }
+    .access-row{display:flex;gap:8px;margin-bottom:6px;}
+    .access-label{width:70px;color:#999;}
+    .reserve-buttons{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;}
+    .reserve-btn{
+      padding:8px 18px;border-radius:999px;border:1px solid #d59aa5;background:#fff;font-size:0.85rem;cursor:pointer;
+    }
+
+    @media(max-width:768px){
+      .hero-inner{grid-template-columns:1fr;}
+      .profile-wrapper{grid-template-columns:1fr;}
+      .menu-grid{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container header-inner">
+    <div class="logo">
+      TAKUMI YAMAGUCHI
+      <span class="logo-sub">山口 拓美｜白髪デザイン</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#top">TOP</a></li>
+        <li><a href="#menu">MENU</a></li>
+        <li><a href="#profile">STYLIST</a></li>
+        <li><a href="#access">ACCESS</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <div class="hero-tagline">FOR BUSY ADULT WOMEN</div>
+        <h1 class="hero-title">白髪を“染める”から“楽しむ”へ。</h1>
+        <p class="hero-caption">山口拓美｜ヤマグチタクミ</p>
+        <p class="hero-copy">
+          「なかなか時間がない…」「美容室は時間がかかる…」<br>
+          忙しい大人女性のために、<strong>カット＋カラーを2時間以内</strong>で完結。<br>
+          白髪を“隠す”だけでなく“楽しめる”デザインを提案します。
+        </p>
+
+        <div class="hero-buttons">
+          <a href="https://lin.ee/" target="_blank">
+            <button class="btn-main">LINEで予約・相談</button>
+          </a>
+          <a href="https://beauty.hotpepper.jp/CSP/bt/reserve/?storeId=H000552850&stylistId=T000727054" target="_blank">
+            <button class="btn-sub">HotPepperから予約</button>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <img src="top.jpg" alt="山口拓美 写真">
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="container">
+      <h2 class="section-title">MENU</h2>
+      <p class="section-subtitle">人気の時短×白髪デザインメニュー</p>
+
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-title">カット</div>
+          <div class="menu-price">¥5,500</div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-title">カット＋カラー</div>
+          <div class="menu-price">¥13,000</div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-title">カット＋カラー＋トリートメント</div>
+          <div class="menu-price">¥18,500</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFILE -->
+  <section id="profile">
+    <div class="container">
+      <h2 class="section-title">STYLIST</h2>
+      <p class="section-subtitle">「白髪を楽しむ」価値観を広げるために。</p>
+
+      <div class="profile-wrapper">
+        <div class="profile-photo">
+          <img src="top.jpg" alt="山口拓美">
+        </div>
+        <div>
+          <h3 style="font-size:1.2rem;font-weight:600;margin-bottom:4px;">山口 拓美</h3>
+          <p style="font-size:0.9rem;color:#888;margin-bottom:16px;">Yamaguchi Takumi</p>
+
+          <p>
+            時間がなくても、白髪があっても、<br>
+            おしゃれをあきらめてほしくない。<br><br>
+            大人女性の「白髪の悩み」にしっかり寄り添い、<br>
+            2時間以内で仕上げるスマートなサロンワークで、<br>
+            日常の中でも無理なく続けられるヘアデザインを提案しています。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCESS -->
+  <section id="access">
+    <div class="container">
+      <h2 class="section-title">ACCESS & RESERVE</h2>
+      <p class="section-subtitle">埼玉県和光市｜完全予約制</p>
+
+      <div class="access-box">
+        <div class="access-row">
+          <div class="access-label">住所</div>
+          <div class="access-value">埼玉県和光市</div>
+        </div>
+
+        <div class="access-row">
+          <div class="access-label">営業時間</div>
+          <div class="access-value">
+            月・水・金・土：10:00〜18:00<br>
+            日：9:30〜17:30
+          </div>
+        </div>
+
+        <div class="access-row">
+          <div class="access-label">定休日</div>
+          <div class="access-value">火曜日</div>
+        </div>
+
+        <div class="reserve-buttons">
+          <a href="https://lin.ee/" target="_blank" class="reserve-btn">LINEで予約</a>
+          <a href="https://beauty.hotpepper.jp/CSP/bt/reserve/?storeId=H000552850&stylistId=T000727054"
+             target="_blank" class="reserve-btn">HotPepperで予約</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container" style="font-size:0.75rem;color:#aaa;text-align:center;padding:24px 0;">
+    © <span id="year"></span> Takumi Yamaguchi. All Rights Reserved.
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
